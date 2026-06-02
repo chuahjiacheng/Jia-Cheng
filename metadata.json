@@ -1,0 +1,6 @@
+{
+  "name": "StudyLock",
+  "description": "Active recall study assistant for Year 8 IGCSE students in Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
